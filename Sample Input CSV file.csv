@@ -1,0 +1,1 @@
+﻿"Some of the query optimization practice includes creating indexes for faster retrieval, making use of JOIN operations, minimizing the usage of subqueries and complex queries, utilizing the stored procedures where possible and normalizing the DB tables whenever required to remove the unnecessary redundant data."

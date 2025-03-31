@@ -1,0 +1,6 @@
+streamlit
+gtts
+openai
+PyPDF2
+pandas
+python-docx
