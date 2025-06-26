@@ -1,1 +1,1 @@
-web: streamlit run text_translator_app.py --server.port=$PORT
+web: streamlit run Text_Translation_App.py --server.port=$PORT
