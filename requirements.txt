@@ -1,6 +1,6 @@
 streamlit
 gtts
-openai
+openai==0.28.1
 PyPDF2
 pandas
 python-docx
