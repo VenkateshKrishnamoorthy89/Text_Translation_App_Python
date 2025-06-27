@@ -27,7 +27,8 @@ LANGUAGES = {
     "Japanese": "ja",
     "Korean": "ko",
     "Arabic": "ar",
-    "Russian": "ru"
+    "Russian": "ru",
+    "Tamil": "ta"
 }
 
 # Function to call GPT-3.5-turbo for translation
