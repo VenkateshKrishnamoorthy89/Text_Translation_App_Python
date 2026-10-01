@@ -34,12 +34,17 @@ LANGUAGES = {
 # Function to call GPT-3.5-turbo for translation
 def translate_text(text, target_language):
     prompt = f"Translate the following text to {target_language}:\n{text}"
-    response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",
-        messages=[
-            {"role": "user", "content": prompt}
-        ]
-    )
+   # response = openai.ChatCompletion.create(
+   #     model="gpt-3.5-turbo",
+   #    messages=[
+   #       {"role": "user", "content": prompt}
+   #    ]
+   #  )
+    
+response = openai.chat.completions.create(
+    model="gpt-4",
+    messages=[{"role": "user", "content": prompt}]
+)
     return response.choices[0].message['content'].strip()
 
 # Function to convert text to speech using gTTS
